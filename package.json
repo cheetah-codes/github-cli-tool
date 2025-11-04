@@ -1,0 +1,24 @@
+{
+  "name": "github-cli",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "devDependencies": {},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "bin":{
+    "github-cli":"./index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cheetah-codes/github-cli-tool.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/cheetah-codes/github-cli-tool/issues"
+  },
+  "homepage": "https://github.com/cheetah-codes/github-cli-tool#readme"
+}
